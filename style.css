@@ -1,0 +1,720 @@
+/* GERAL */
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    background-color: #151515;
+    height: 100vh;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+}
+
+.botao-contato button {
+    padding: 10px 30px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    background-color: #8230e5;
+    border: 0px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .2s;
+    user-select: none;
+}
+
+h2.titulo {
+    color: #fff;
+    font-size: 38px;
+    text-align: center;
+    user-select: none;
+}
+
+h2.titulo span {
+    color: #8230e5;
+}
+
+/* CABEÇALHO */
+
+section.topo-site .botao-contato2 button {
+
+    padding: 10px 30px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    background-color: #8230e5;
+    border: 0px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .2s;
+    user-select: none;
+
+}
+
+
+header {
+    padding: 40px 4%;
+}
+
+header>.interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: #a5a4a4;
+    text-decoration: none;
+    display: inline-block;
+}
+
+header nav.menuzinho a:hover {
+    color: #8230e5;
+    transform: scale(1.05);
+    transition: .2s;
+}
+
+header nav ul {
+    list-style-type: none;
+
+}
+
+header nav.menuzinho ul li {
+    display: inline-block;
+    padding: 0px 30px;
+}
+
+button:hover,
+form .btn-enviar input:hover {
+    box-shadow: 0px 0px 8px #b9ef00;
+    transform: scale(1.05);
+
+}
+
+
+
+/* TOPO SITE */
+
+section.topo-site {
+    padding: 40px 4%;
+
+}
+
+section.topo-site .flex {
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+
+.topo-site h1 {
+    color: #b9ef00;
+    font-size: 52px;
+    user-select: none;
+}
+
+.topo-site .texto-topo-site p {
+    color: #fff;
+    margin: 40px 0;
+    font-size: 20px;
+    user-select: none;
+}
+
+.img-site {
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+    user-select: none;
+    cursor: pointer;
+}
+
+
+@keyframes flutuar {
+    0% {
+        top: 0;
+    }
+
+    100% {
+        top: 30px;
+    }
+}
+
+
+/* ESPECIALIDADES PAPAI */
+
+section.especialidades {
+    padding: 40px 4%;
+
+}
+
+section.especialidades .flex {
+    gap: 60px;
+}
+
+.especialidades .especialidades-box {
+    color: #fff;
+    padding: 40px;
+    margin-top: 45px;
+    border-radius: 20px;
+    transition: .2s;
+    user-select: none;
+}
+
+.especialidades .especialidades-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #9f61bb7e;
+}
+
+
+.especialidades .especialidades-box i {
+    font-size: 58px;
+    color: #b9ef00;
+}
+
+.especialidades .especialidades-box h3 {
+    font-size: 26px;
+    margin: 15px 0;
+}
+
+/*  SOBRE EUU */
+
+section.sobre {
+    padding: 70px 4%;
+}
+
+section.sobre .flex {
+    align-items: center;
+    gap: 60px;
+}
+
+.txt-sobre {
+    color: #fff;
+}
+
+.txt-sobre h2 {
+    font-size: 40px;
+    line-height: 40px;
+    margin-bottom: 30px;
+}
+
+.txt-sobre h2 span {
+    color: #b9ef00;
+    display: block;
+}
+
+.txt-sobre p {
+    margin: 20px 0;
+    text-align: justify;
+    font-size: 20px;
+}
+
+.btn-insta button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #8230e5;
+    font-size: 22px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+    color: #fff;
+}
+
+.btn-zap button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #8230e5;
+    font-size: 22px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+    color: #fff;
+    position: relative;
+    left: 70px;
+    bottom: 59px;
+}
+
+.btn-instas button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #c58338;
+    font-size: 22px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+    color: #fff;
+    position: relative;
+    left: 520px;
+    top: 2px;
+}
+
+.btn-zaps button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #c58338;
+    font-size: 22px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+    color: #fff;
+    position: relative;
+    left: 0px;
+    bottom: 0px;
+}
+
+
+
+.img-sobre {
+    cursor: pointer;
+    transition: .2s;
+}
+
+.img-sobre:hover {
+    transform: scale(1.05);
+
+}
+
+
+/* PORTFÓLIOOO */
+
+
+section.portfolio .flex {
+    justify-content: space-around;
+    margin-top: 60px;
+
+}
+
+.img-port {
+    width: 320px;
+    height: 665px;
+    background-size:contain;
+    background-position: 100%;
+    transition: .8s;
+    cursor: pointer;
+    border-radius: 40px;
+    position: relative;
+    margin-bottom: 50px;
+}
+
+.img-port:hover {
+    background-position: 100% 100%;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000ad;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #fff;
+    opacity: 0;
+    transition: .5s;
+}
+
+.overlay:hover {
+    opacity: 1;
+
+}
+
+section.portfolio2 .flex {
+    justify-content: space-around;
+
+}
+
+
+.img-port2 {
+    width: 320px;
+    height: 665px;
+    background-size: contain;
+    background-position: 100% 50%;
+    transition: .8s;
+    cursor: pointer;
+    border-radius: 40px;
+    position: relative;
+    margin-bottom: 50px;
+}
+
+.img-port2:hover {
+    background-position: 100% 100%;
+}
+
+.overlay2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000ad;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #fff;
+    opacity: 0;
+    transition: .5s;
+}
+
+.overlay2:hover {
+    opacity: 1;
+
+}
+
+
+section.portfolio3 .flex {
+    justify-content: space-around;
+
+}
+
+.img-port3 {
+    width: 320px;
+    height: 665px;
+    background-size: contain;
+    background-position: 100% 50%;
+    transition: .8s;
+    cursor: pointer;
+    border-radius: 40px;
+    position: relative;
+    margin-bottom: 50px;
+}
+
+.img-port3:hover {
+    background-position: 100% 100%;
+}
+
+.overlay3 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000ad;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #fff;
+    opacity: 0;
+    transition: .5s;
+}
+
+.overlay3:hover {
+    opacity: 1;
+
+}
+
+/* FORMULARIOOOUUU */
+
+section.formulario {
+    padding: 80px 4%;
+
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    background-color: #333333c7;
+    border: 0;
+    outline: 0;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: #fff;
+    font-size: 18px;
+}
+
+form textarea {
+    resize: none;
+}
+
+form .btn-enviar {
+    margin-top: 30px;
+    text-align: center;
+}
+
+form .btn-enviar input {
+    width: 120px;
+    background-color: #c58338;
+    color: #fff;
+    font-weight: 600px;
+    cursor: pointer;
+    transition: .2s;
+
+}
+
+
+.menu-mobile{
+    display: none;
+}
+
+.btn-abrir-menu{
+    display: none;
+}
+
+
+/* RODA PÉ */
+
+footer {
+    padding: 60px 4%;
+    box-shadow: 0 0 40px 10px #ffffff1d;
+}
+
+footer .flex {
+    justify-content: space-between;
+}
+
+footer .line {
+    padding: 20px 0;
+}
+
+.borda {
+    border-top: 2px solid #8230e5;
+}
+
+
+footer .line p i {
+    color: #c58338;
+    font-size: 20px;
+}
+
+footer .line p a {
+    color: #fff;
+}
+
+
+@media screen and (max-width : 1020px) {
+
+    /* GERAL */
+    .flex {
+        flex-direction: column;
+    }
+
+    h2.titulo {
+        font-size: 30px;
+        line-height: 30px;
+        text-align: center;
+    }
+
+    .topo-site .flex {
+        flex-direction: column-reverse;
+    }
+
+    /* CABEÇALHO */
+    .menuzinho,
+    .botao-contato {
+        display: none;
+    }
+
+    /* topo site */
+
+
+    section.topo-site {
+        padding: 20px 8%;
+
+    }
+
+
+    .topo-site h1 {
+        font-size: 28px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    section.topo-site .flex {
+        gap: 50px;
+    }
+
+    /* ESPECIALIDADES PAPAI */
+
+    section.especialidades {
+        padding: 40px 8%;
+
+    }
+
+    /*  SOBRE EUU */
+
+section.sobre {
+    padding: 70px 8%;
+}
+
+.txt-sobre h2 {
+    font-size: 30px;
+    line-height: 35px;
+    text-align: center;
+}
+
+
+.txt-sobre p {
+    margin: 10px 4%;
+    text-align: justify;
+    font-size: 20px;
+}
+
+.btn-insta {
+    align-items: center;
+    
+}
+
+/* portfolio */
+
+section.portfolio .flex {
+    padding: 80px 9%;
+    margin-top: 20px;
+
+
+}
+
+section.portfolio2 .flex {
+    padding: 20px 9%;
+    margin-top: 20px;
+
+}
+
+section.portfolio3 .flex {
+    padding: 20px 9%;
+    margin-top: 20px;
+
+}
+
+.btn-instas{
+    display: none;
+
+}
+.btn-zaps{
+    display: none;
+}
+
+.topo-site .botao-contato2{
+text-align: center;}
+
+.line .logo-footer{
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+
+.line .line-footer{
+    text-align: center;
+}
+
+    /* estilo mobile menu */
+
+
+    .overlay-menu{
+        background-color: #0000008a;
+        width: 100%;
+        height: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 888888;
+        display: none;
+        opacity: 0%;
+    }
+    .btn-abrir-menu i{
+    
+        color: #c58338;
+        font-size: 40px;
+    
+    }
+    
+    
+    .menu-mobile{
+        background-color: #202020;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        right: 0;
+        z-index: 999999;
+        width: 0%;
+        overflow: hidden;
+        transition: .5s;
+    }
+    
+    .menu-mobile.open-menu{
+        width: 70%;
+    }
+    
+    .menu-mobile.open-menu ~.overlay-menu{
+        display: block;
+    }
+    
+    .menu-mobile .btn-fechar i{
+        color: #c58338;
+        font-size: 30px;
+    
+    }
+    
+    .menu-mobile .btn-fechar{
+        padding: 20px 5%;
+    
+    }
+    
+    .menu-mobile nav ul{
+        text-align: right;
+    }
+    
+    .menu-mobile nav ul li a{
+        color:#fff;
+        font-size: 20px;
+        font-weight: 300;
+        padding: 20px 8%;
+        display: block;
+    }
+    
+    .menu-mobile nav ul li a:hover{
+        background-color: #d88424;
+    }
+    
+    .menu-mobile{
+        display: block;
+    }
+
+    .btn-abrir-menu{
+        display: block;
+    }
+
+    .menu-mobile{
+        display: block;
+    }
+
+}
